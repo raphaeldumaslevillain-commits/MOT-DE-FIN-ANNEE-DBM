@@ -43,11 +43,10 @@
       color: #1d1d1d !important;
     }
     .email-link[href^="\7b"] { display: none !important; }
-    @media only screen and (max-width: 568px) {
-      .talent-scroll { width: 0 !important; min-width: 100% !important; }
-      .talent-swipe { display: block !important; }
-    }
     @media only screen and (max-width: 520px) {
+      .talent-copy { padding: 6px 3px 7px !important; }
+      .talent-name { margin: 0 !important; min-height: 0 !important; font-size: 10px !important; line-height: 13px !important; letter-spacing: 0 !important; }
+      .talent-arrow, .talent-bio { display: none !important; }
       .frame { padding: 12px 0 !important; }
       .inset { padding-left: 22px !important; padding-right: 22px !important; }
       .masthead { padding-top: 21px !important; padding-bottom: 20px !important; }
@@ -203,52 +202,51 @@
             <td class="inset ink-on-light" bgcolor="#ffffff" style="padding:30px 36px 36px;background-color:#ffffff;color:#1d1d1d;">
               <p style="margin:0 0 8px;font-size:11px;line-height:17px;letter-spacing:1.6px;font-weight:600;color:#1d1d1d;">QUARKS · TALENT MANAGEMENT</p>
               <h2 class="section-title" style="margin:0 0 21px;font-size:36px;line-height:37px;letter-spacing:-1.3px;font-weight:900;text-transform:uppercase;color:#1d1d1d;">Les talents ont la parole</h2>
-              <p class="talent-swipe" style="display:none;margin:0 0 8px;font-size:11px;line-height:16px;font-weight:600;color:#1d1d1d;mso-hide:all;">Faites défiler les profils&nbsp;→</p>
-              <div class="talent-scroll" role="region" aria-label="Les cinq profils Quarks" style="max-width:100%;overflow-x:auto;">
-                <table class="talent-strip" role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%;min-width:500px;table-layout:fixed;">
-                  <tr>
-                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
-                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/zoe.jpg" alt="Portrait de Zoé La Modeuze" width="101" style="display:block;width:100%;height:auto;border:0;color:#1d1d1d;">
+              <table class="talent-strip" role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="display:table;width:100%;table-layout:fixed;">
+                <tbody style="display:table-row-group;">
+                  <tr style="display:table-row;">
+                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="display:table-cell;width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
+                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/zoe.jpg" alt="Portrait de Zoé La Modeuze" width="101" style="display:block;width:100%;max-width:100%;height:auto;border:0;color:#1d1d1d;">
                     <div class="talent-copy" style="padding:9px 7px 12px;color:#1d1d1d;overflow-wrap:break-word;word-wrap:break-word;">
-                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.instagram.com/zoelamodeuze/" style="color:#1d1d1d;text-decoration:underline;">Zoé La Modeuze&nbsp;↗</a></h3>
-                      <p style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Ancienne journaliste, elle parle de mode, de sport et de vie de famille avec autodérision.</p>
+                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.instagram.com/zoelamodeuze/" style="color:#1d1d1d;text-decoration:underline;">Zoé La Modeuze<span class="talent-arrow">&nbsp;↗</span></a></h3>
+                      <p class="talent-bio" style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Ancienne journaliste, elle parle de mode, de sport et de vie de famille avec autodérision.</p>
                     </div>
                   </td>
-                  <td width="1%" aria-hidden="true" style="width:1%;font-size:0;line-height:0;">&nbsp;</td>
-                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
-                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/megan.jpg" alt="Portrait de Megan VLT" width="101" style="display:block;width:100%;height:auto;border:0;color:#1d1d1d;">
+                  <td width="1%" aria-hidden="true" style="display:table-cell;width:1%;font-size:0;line-height:0;">&nbsp;</td>
+                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="display:table-cell;width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
+                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/megan.jpg" alt="Portrait de Megan VLT" width="101" style="display:block;width:100%;max-width:100%;height:auto;border:0;color:#1d1d1d;">
                     <div class="talent-copy" style="padding:9px 7px 12px;color:#1d1d1d;overflow-wrap:break-word;word-wrap:break-word;">
-                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/megan" style="color:#1d1d1d;text-decoration:underline;">Megan VLT&nbsp;↗</a></h3>
-                      <p style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Directrice artistique et fondatrice de Cupkie, elle raconte autant ses projets d’entrepreneure que ses trouvailles mode.</p>
+                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/megan" style="color:#1d1d1d;text-decoration:underline;">Megan VLT<span class="talent-arrow">&nbsp;↗</span></a></h3>
+                      <p class="talent-bio" style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Directrice artistique et fondatrice de Cupkie, elle raconte autant ses projets d’entrepreneure que ses trouvailles mode.</p>
                     </div>
                   </td>
-                  <td width="1%" aria-hidden="true" style="width:1%;font-size:0;line-height:0;">&nbsp;</td>
-                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
-                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/elisa.jpg" alt="Portrait d’Elisa, Et Dieu Créa" width="101" style="display:block;width:100%;height:auto;border:0;color:#1d1d1d;">
+                  <td width="1%" aria-hidden="true" style="display:table-cell;width:1%;font-size:0;line-height:0;">&nbsp;</td>
+                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="display:table-cell;width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
+                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/elisa.jpg" alt="Portrait d’Elisa, Et Dieu Créa" width="101" style="display:block;width:100%;max-width:100%;height:auto;border:0;color:#1d1d1d;">
                     <div class="talent-copy" style="padding:9px 7px 12px;color:#1d1d1d;overflow-wrap:break-word;word-wrap:break-word;">
-                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/elisa-" style="color:#1d1d1d;text-decoration:underline;">Elisa · Et Dieu Créa&nbsp;↗</a></h3>
-                      <p style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Pionnière du lifestyle, elle raconte ses voyages en famille et parle de confiance en soi à travers son quotidien.</p>
+                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/elisa-" style="color:#1d1d1d;text-decoration:underline;">Elisa · Et Dieu Créa<span class="talent-arrow">&nbsp;↗</span></a></h3>
+                      <p class="talent-bio" style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Pionnière du lifestyle, elle raconte ses voyages en famille et parle de confiance en soi à travers son quotidien.</p>
                     </div>
                   </td>
-                  <td width="1%" aria-hidden="true" style="width:1%;font-size:0;line-height:0;">&nbsp;</td>
-                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
-                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/juju.jpg" alt="Portrait de Juju Fitcats" width="101" style="display:block;width:100%;height:auto;border:0;color:#1d1d1d;">
+                  <td width="1%" aria-hidden="true" style="display:table-cell;width:1%;font-size:0;line-height:0;">&nbsp;</td>
+                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="display:table-cell;width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
+                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/juju.jpg" alt="Portrait de Juju Fitcats" width="101" style="display:block;width:100%;max-width:100%;height:auto;border:0;color:#1d1d1d;">
                     <div class="talent-copy" style="padding:9px 7px 12px;color:#1d1d1d;overflow-wrap:break-word;word-wrap:break-word;">
-                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/justine" style="color:#1d1d1d;text-decoration:underline;">Juju Fitcats&nbsp;↗</a></h3>
-                      <p style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Des défis sportifs aux plateaux télé, elle parle de sport et de bien-être avec humour et franchise.</p>
+                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/justine" style="color:#1d1d1d;text-decoration:underline;">Juju Fitcats<span class="talent-arrow">&nbsp;↗</span></a></h3>
+                      <p class="talent-bio" style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Des défis sportifs aux plateaux télé, elle parle de sport et de bien-être avec humour et franchise.</p>
                     </div>
                   </td>
-                  <td width="1%" aria-hidden="true" style="width:1%;font-size:0;line-height:0;">&nbsp;</td>
-                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
-                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/bilal.jpg" alt="Portrait de Bilal Hassani" width="101" style="display:block;width:100%;height:auto;border:0;color:#1d1d1d;">
+                  <td width="1%" aria-hidden="true" style="display:table-cell;width:1%;font-size:0;line-height:0;">&nbsp;</td>
+                  <td class="talent-card" width="19.2%" bgcolor="#fff5c0" valign="top" style="display:table-cell;width:19.2%;vertical-align:top;background-color:#fff5c0;color:#1d1d1d;">
+                    <img src="https://raw.githubusercontent.com/raphaeldumaslevillain-commits/MOT-DE-FIN-ANNEE-DBM/main/assets/talents/bilal.jpg" alt="Portrait de Bilal Hassani" width="101" style="display:block;width:100%;max-width:100%;height:auto;border:0;color:#1d1d1d;">
                     <div class="talent-copy" style="padding:9px 7px 12px;color:#1d1d1d;overflow-wrap:break-word;word-wrap:break-word;">
-                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/bilal" style="color:#1d1d1d;text-decoration:underline;">Bilal Hassani&nbsp;↗</a></h3>
-                      <p style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Sur scène comme à l’écran, l’artiste mêle musique, mode et beauté dans ses créations.</p>
+                      <h3 class="talent-name" style="margin:0 0 6px;min-height:34px;font-size:13px;line-height:17px;letter-spacing:-0.25px;font-weight:900;color:#1d1d1d;"><a href="https://www.agencequarks.com/profiles/bilal" style="color:#1d1d1d;text-decoration:underline;">Bilal Hassani<span class="talent-arrow">&nbsp;↗</span></a></h3>
+                      <p class="talent-bio" style="margin:0;font-size:12px;line-height:17px;font-weight:400;color:#1d1d1d;">Sur scène comme à l’écran, l’artiste mêle musique, mode et beauté dans ses créations.</p>
                     </div>
                   </td>
                   </tr>
-                </table>
-              </div>
+                </tbody>
+              </table>
             </td>
           </tr>
 
